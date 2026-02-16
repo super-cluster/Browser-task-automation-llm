@@ -1,0 +1,13 @@
+[project]
+name = "automate-browser"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "browser-use>=0.11.9",
+    "langchain-openai>=1.1.9",
+    "openai>=2.20.0",
+    "playwright>=1.58.0",
+    "python-dotenv>=1.2.1",
+]

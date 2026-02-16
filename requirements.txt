@@ -1,0 +1,15 @@
+# Core browser automation
+playwright
+openai
+python-dotenv
+browser-use
+langchain-openai
+ollama
+
+# API and task queue
+fastapi
+uvicorn[standard]
+celery[redis]
+redis
+flower
+pydantic-settings
